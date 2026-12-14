@@ -1,0 +1,35 @@
+ANONS KAYITLARI (gerçek insan sesi)
+
+Aşağıdaki cümleleri bir kişiye, sakin ama ciddi bir "fabrika anonsu" tonuyla
+telefonla kaydettirin (iPhone: Ses Kayıtları, Android: Ses Kaydedici).
+Her kaydı bu klasöre AŞAĞIDAKİ DOSYA ADIYLA koyun. Kayıtlar .mp3 olmalı;
+farklı formatta ise questions.js içindeki dosya adını değiştirin (ör. .m4a).
+Oyun kayda kendisi hoparlör efekti (ding-dong + yankı) ekler, siz düz kaydedin.
+
+anons-baslangic.mp3 : Dikkat! Dikkat! Tesiste güç kaybı. Tesis tahliye ediliyor. Tüm personel en yakın acil çıkışa!
+anons-hat3.mp3      : Uyarı! Hat 3 dolum kabininde personel mahsur kaldı.
+anons-yedek.mp3     : Yedek hat devrede. Depo kapısı açılıyor. Tahliye sürüyor.
+anons-bitis.mp3     : Güç geri geldi. Tahliye tamamlandı. Tüm personel toplanma alanında.
+anons-1.mp3         : Dikkat! Dikkat! Tesis tahliye ediliyor. Tüm personel en yakın acil çıkışa ilerlesin.
+anons-2.mp3         : Acil durum! Üretim katında güç kaybı. Asansörleri kullanmayın.
+anons-3.mp3         : Tahliye devam ediyor. Toplanma alanına ilerleyin.
+anons-4.mp3         : Uyarı! Hat 3 basınç farkı kritik seviyede.
+anons-5.mp3         : Dikkat! Bazı kapılar acil durum kilidinde. Panellerden doğrulama yapın.
+
+İpucu: Sessiz bir odada, telefonu ağızdan 20-30 cm uzakta tutarak kaydedin.
+Kaydın başındaki ve sonundaki sessizliği kırpın.
+
+------------------------------------------------------------------
+ARKA PLAN İNSAN SESLERİ (isteğe bağlı, kaos ortamı için)
+
+ortam-kalabalik.mp3 : 20-60 sn'lik, döngü hâlinde çalacak kalabalık/panik
+                      ortam sesi (koşuşturma, uğultu, uzaktan bağırışlar).
+bagiris-1.mp3 … bagiris-4.mp3 : 1-2 sn'lik kısa bağırışlar, ör.
+   "Çabuk çıkın!", "Yardım edin!", "Acil çıkış nerede?!", "Koşun!"
+   Birkaç arkadaşınız farklı seslerle kaydedebilir; ne kadar farklı ses
+   o kadar gerçekçi olur.
+
+Hazır ses de kullanılabilir: Pixabay (pixabay.com/sound-effects) gibi
+sitelerde ücretsiz "crowd panic", "evacuation", "people screaming" sesleri
+var. İndirdiğiniz dosyanın lisansının kurum içi kullanıma uygun olduğunu
+kontrol edin.

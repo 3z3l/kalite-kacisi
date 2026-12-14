@@ -1,0 +1,87 @@
+SORU SESLENDİRME METİNLERİ
+
+Her metni ayrı bir mp3 olarak, yazan dosya adıyla bu klasöre (audio/sorular/) koyun.
+Ses: diğer dosyalarla AYNI ElevenLabs sesi; sıcak, net, samimi bir eğitmen tonu.
+Şıklar okunmaz (oyunda her seferinde yer değiştirir).
+
+TELAFFUZ: "GMP" kısaltması İngilizce harf okunuşuyla "ci em pi" diye okunur.
+Seslendirme aracına metni gönderirken GMP yerine "ci em pi" yazın.
+
+Durum işaretleri:  [ÜRET] = henüz dosyası yok   [YENİDEN ÜRET] = metni/telaffuzu değişti   [TAMAM] = hazır
+
+q_gdp.mp3  [TAMAM]
+Kapı paneli son kaydı gösteriyor: biri saati yanlış yazıp üstünü karalamış. Kayıttaki bu hatayı nasıl düzeltirsin?
+
+q_gdp_dy.mp3  [TAMAM]
+Doğru mu, yanlış mı? Hatalı bir kaydı daksille kapatıp üzerine doğrusunu yazabilirim.
+
+q_gdp_sira.mp3  [TAMAM]
+Kayıttaki hatayı düzeltme adımlarını doğru sıraya koy.
+
+q_ink.mp3  [TAMAM]
+Arşiv kapısını açmak için: GMP kayıtları hangi kalemle doldurulur?
+  → Seslendirmeye gönderilecek metin: Arşiv kapısını açmak için: ci em pi kayıtları hangi kalemle doldurulur?
+
+q_ink_dy.mp3  [TAMAM]
+Doğru mu, yanlış mı? Kurşun kalemle doldurulan bir kayıt, sonradan silinip düzeltilebildiği için daha pratiktir ve kabul edilir.
+
+q_report.mp3  [TAMAM]
+Hatta normal olmayan bir durum (sapma) fark ettin. İLK adımın ne olur?
+
+q_report_dy.mp3  [TAMAM]
+Doğru mu, yanlış mı? Küçük bir sapmayı kendim hemen düzelttiysem, kimseye bildirmeme gerek yoktur.
+
+q_report_sira.mp3  [TAMAM]
+Hatta bir sapma fark ettin. Yapman gerekenleri doğru sıraya koy.
+
+q_date_spot.mp3  [TAMAM]
+Hava kilidi batch kaydını doğruluyor. Tarihi YANLIŞ formatta yazılmış satırı bul.
+
+q_date_secim.mp3  [TAMAM]
+Aşağıdakilerden hangisi doğru yazılmış bir tarihtir?
+
+q_date_input.mp3  [TAMAM]
+Kabin kilidi tarih istiyor. Bu tarihi doğru formatta yaz: 14 Aralık 2026
+
+q_date_dy.mp3  [TAMAM]
+Doğru mu, yanlış mı? Batch kaydına tarihi 12/14/26 şeklinde yazmak bizim tarih formatımıza uygundur.
+
+q_alcoa.mp3  [TAMAM]
+Veri bütünlüğünün temeli ALCOA'dır. İlk 'A' (Attributable) ne demektir?
+
+q_alcoa_dy.mp3  [TAMAM]
+Doğru mu, yanlış mı? ALCOA'daki C harfi, yani Contemporaneous, kaydın iş yapıldığı anda tutulması demektir.
+
+q_backdating.mp3  [TAMAM]
+Merdiven kapısındaki defterde dünden kalma boş bir satır var. Dün yaptığın tartımı kaydetmeyi unuttun. Ne yaparsın?
+
+q_backdating_dy.mp3  [TAMAM]
+Doğru mu, yanlış mı? Unuttuğum bir kaydı, işi yaptığım günün tarihini atarak sonradan yazabilirim.
+
+q_change.mp3  [TAMAM]
+Panodaki not: "Sensör değiştirildi. Kaydı sonra açarım." Bir ekipmanda (ör. sensör) değişiklik yapmadan ÖNCE ne gerekir?
+
+q_change_sira.mp3  [TAMAM]
+Panodaki not: "Sensör değiştirildi. Kaydı sonra açarım." Ekipmanda bir değişiklik gerekiyor. Doğru adımları sıraya koy.
+
+q_assessment.mp3  [TAMAM]
+Bu olay için sapma kaydı açıyorsun. Initial assessment ne kadar sürede tamamlanmalı?
+
+q_assessment_yaz.mp3  [TAMAM]
+Initial assessment en geç kaç gün içinde tamamlanmalı? Sadece rakamı yaz.
+
+q_unlabeled.mp3  [TAMAM]
+Soğuk oda kapısının önünde etiketi olmayan bir numune kabı duruyor. Etiketsiz bir numune kabı bulursan ne yaparsın?
+
+q_unlabeled_dy.mp3  [TAMAM]
+Soğuk oda kapısının önünde etiketi olmayan bir numune kabı duruyor. Doğru mu, yanlış mı? Etiketsiz bir kabın içinde ne olduğundan eminsem, kendim etiketleyip kullanabilirim.
+
+q_quarantine.mp3  [TAMAM]
+Son kilit! KARANTİNA statüsündeki bir hammadde üretime gönderilebilir mi?
+
+q_quarantine_dy.mp3  [TAMAM]
+Doğru mu, yanlış mı? Tedarikçinin analiz sertifikası varsa, karantinadaki malzeme QA onayı beklemeden üretimde kullanılabilir.
+
+q_quarantine_sira.mp3  [TAMAM]
+Yeni gelen bir hammaddenin üretime kadarki yolculuğunu sıraya koy.
+
